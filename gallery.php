@@ -55,7 +55,7 @@ $quotes = [
               <img src="<?= $src ?>" alt="<?= h(caption($file)) ?>" loading="lazy">
               <span class="gallery-zoom" aria-hidden="true">+</span>
             </a>
-            <figcaption><?= h(caption($file)) ?></figcaption>
+            <!-- <figcaption><?= h(caption($file)) ?></figcaption> -->
           </figure>
         <?php endforeach; ?>
       </section>

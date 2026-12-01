@@ -2,12 +2,12 @@
 // All site content lives here. Every text is ['en' => ..., 'ar' => ...]. Replace the placeholders.
 return [
   'brand'    => 'Hasan',
-  'name'     => ['en' => 'Hasan Shhade', 'ar' => 'حسن شحادة'],
+  'name'     => ['en' => 'Hasan Shhade', 'ar' => 'حسن شحادي'],
   'role'     => ['en' => 'Backend Developer', 'ar' => 'مطوّر Backend'],
   'email'    => 'hasnshhade11@gmail.com',
   'phone'    => '', // optional public phone number; leave empty to hide it
   'site'     => 'https://yourdomain.com',
-  'location' => ['en' => 'Aleppo, Syria', 'ar' => 'حلب، سوريا'],
+  'location' => ['en' => 'Idlib, Syria', 'ar' => 'إدلب، سوريا'],
   'social'   => [ // key: github | linkedin | telegram | youtube  (add any of them, order shown here is the order displayed)
     ['key' => 'github',   'label' => ['en' => 'GitHub',   'ar' => 'GitHub'],   'url' => '#'],
     ['key' => 'linkedin', 'label' => ['en' => 'LinkedIn', 'ar' => 'LinkedIn'], 'url' => '#'],
