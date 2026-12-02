@@ -4,52 +4,57 @@ session_start();
 
 $projects = [
   [
-    'slug'  => 'used-store', // optional screenshot: assets/img/used-store.jpg
+    'slug'  => 'used-store', // يبحث تلقائياً عن used-store.(png|jpg|jpeg|webp) أو أضف 'img' => 'اسم_الصورة.png'
     'title' => ['en' => 'Used Products Marketplace (2025)', 'ar' => 'متجر المنتجات المستعملة (2025)'],
+    'img'   => 'suqna.png',
     'desc'  => [
       'en' => 'A Laravel platform where users buy and sell used products: listings, image uploads, seller-buyer interaction and admin moderation before publishing.',
       'ar' => 'منصة بـ Laravel تتيح للمستخدمين بيع وشراء المنتجات المستعملة بسهولة، تشمل إضافة المنتجات والصور والتفاعل بين البائع والمشتري مع إشراف المدير قبل النشر.',
     ],
     'tags' => ['Laravel', 'PHP', 'MySQL', 'Bootstrap'],
-    'repo' => 'https://github.com/YOUR_USERNAME/used-products-store',
+    'repo' => 'https://github.com/Anas-Almbark/Souqna',
     'demo' => '#',
   ],
   [
     'slug'  => 'hospital-system',
     'title' => ['en' => 'Hospital Management System', 'ar' => 'نظام إدارة المشافي'],
+    'img'   => 'hms.png',
     'desc'  => [
       'en' => 'Laravel system for patients, appointments, invoicing and Spatie role-based permissions, with an AI medical assistant.',
       'ar' => 'نظام متكامل بـ Laravel لإدارة المرضى والمواعيد والفواتير وصلاحيات المستخدمين عبر Spatie، مزوّد بمساعد طبي ذكي.',
     ],
-    'tags' => ['Laravel', 'MySQL', 'Spatie', 'AI API'],
-    'repo' => 'https://github.com/YOUR_USERNAME/hospital-management',
+    'tags' => ['Laravel 11', 'MySQL', 'Spatie', 'AI API'],
+    'repo' => 'https://github.com/Anas-Almbark/MediCare-Hospital-Management-System',
     'demo' => '#',
   ],
   [
     'slug'  => 'municipal-complaints',
     'title' => ['en' => 'Municipal Complaints System (2024)', 'ar' => 'نظام شكاوى البلدية (2024)'],
+    'img'   => 'complaints.png',
     'desc'  => [
       'en' => 'Co-developed a municipal complaints portal with a responsive interface that lets citizens submit complaints and track their status.',
       'ar' => 'المشاركة في تطوير نظام شكاوى البلدية بواجهة تفاعلية متجاوبة تسهّل على المواطنين تقديم الشكاوى ومتابعة حالتها بوضوح.',
     ],
-    'tags' => ['HTML5', 'CSS3', 'PHP', 'Responsive'],
+    'tags' => ['HTML5', 'CSS3', 'PHP', 'Responsive', 'MySQL'],
     'repo' => 'https://github.com/hasan-sh1/Municipal-complaints',
-    'demo' => '#',
+    'demo' => 'https://complaints-system.free.nf/',
   ],
   [
     'slug'  => 'erada-lms',
     'title' => ['en' => 'Irada Educational Platform (2023)', 'ar' => 'منصة إرادة التعليمية (2023)'],
+    'img'   => 'erada.png',
     'desc'  => [
       'en' => 'Integrated educational system with interactive interfaces, automated reports and certificates, focused on user experience and data management.',
       'ar' => 'نظام تعليمي متكامل يركز على بناء واجهات تفاعلية وإصدار التقارير والشهادات مع تحسين تجربة المستخدم وإدارة البيانات.',
     ],
-    'tags' => ['PHP', 'Laravel', 'JavaScript', 'MySQL'],
+    'tags' => ['PHP', 'JavaScript', 'MySQL'],
     'repo' => 'https://github.com/hasan-sh1/Online-education-platform',
     'demo' => 'https://eradacom.free.nf/index.php?i=1',
   ],
   [
     'slug'  => 'codeverse',
     'title' => ['en' => 'CodeVerse: Programmers World', 'ar' => 'CodeVerse: عالم المبرمجين'],
+    'img'   => 'pr1.png',
     'desc'  => [
       'en' => 'Modern educational platform for learning programming, with a sleek dark UI, structured learning paths and interactive sections.',
       'ar' => 'منصة ويب تعليمية حديثة لتعلّم البرمجة بتصميم داكن عصري ومسارات تعليمية منظمة وأقسام تفاعلية.',
@@ -59,13 +64,50 @@ $projects = [
     'demo' => 'https://hasan-sh1.github.io/for_my_future/',
   ],
   [
+  'slug'  => 'barbershop-page',
+  'title' => ['en' => 'Barbershop Digital Storefront', 'ar' => 'صفحة تعريفية لصالون حلاقة'],
+  'img' =>'karizma.png',
+  'desc'  => [
+    'en' => 'A modern, mobile-first landing page for a barbershop featuring direct contact links, social channels, and salon location.',
+    'ar' => 'صفحة تعريفية عصرية ومتجاوبة مع الهواتف لصالون حلاقة، تجمع روابط التواصل المباشر وحسابات السوشيال ميديا وموقع الصالون.',
+  ],
+  'tags' => ['HTML5', 'CSS3', 'Responsive', 'UI/UX'],
+  'repo' => '#',
+  'demo' => 'https://hasan-sh1.github.io/Karizma/',
+],
+[
+  'slug'  => 'clothing-store-page',
+  'title' => ['en' => 'Clothing Store Landing Page', 'ar' => 'واجهة تعريفية لمتجر ألبسة'],
+  'img' => 'clothstore.png',
+  'desc'  => [
+    'en' => 'A sleek, single-page landing website for a clothing store that unifies all social media channels and direct customer contact links in one mobile-friendly hub.',
+    'ar' => 'صفحة هبوط عصرية من صفحة واحدة لمتجر ألبسة، تجمع جميع حسابات التواصل الاجتماعي وروابط التواصل المباشر مع العملاء في واجهة متجاوبة مع الهواتف.',
+  ],
+  'tags' => ['HTML5', 'CSS3', 'Responsive', 'UI/UX'],
+  'repo' => '#',
+  'demo' => 'https://hasan-sh1.github.io/al-abd-store/',
+],
+[
+  'slug'  => 'wedding-invitation',
+  'title' => ['en' => 'Digital Wedding Invitation', 'ar' => 'بطاقة دعوة زفاف إلكترونية'],
+  'img' => 'wedd.png',
+  'desc'  => [
+    'en' => 'An interactive, bilingual (AR/EN) digital wedding invitation featuring an animated reveal, background music toggle, live countdown timer, and Google Maps venue directions.',
+    'ar' => 'بطاقة دعوة زفاف إلكترونية تفاعلية ثنائية اللغة (عربي/إنجليزي)، تضم شاشة فتح متحركة، تشغيل موسيقى خلفية، عداداً تنازلياً حياً، ورابطاً مباشراً لموقع الصالة على خرائط Google.',
+  ],
+  'tags' => ['HTML5', 'CSS3', 'JavaScript', 'UI/UX'],
+  'repo' => '#', 
+  'demo' => 'https://hasan-sh1.github.io/wedding-invitation/',
+],
+  [
     'slug'  => 'inventory-system',
     'title' => ['en' => 'Inventory Management System', 'ar' => 'نظام إدارة المستودعات والجرد'],
+    'img' => 'inv.png',
     'desc'  => [
       'en' => 'Warehouse tracking and stocktaking platform on Laravel 12 and MySQL: weekly Excel imports, role permissions and printable A4 reports.',
       'ar' => 'منصة لإدارة المستودعات والجرد مبنية بـ Laravel 12 وMySQL، تدعم استيراد ملفات Excel الأسبوعية وإدارة الصلاحيات وتقارير طباعة A4.',
     ],
-    'tags' => ['Laravel 12', 'MySQL', 'Excel', 'Spatie'],
+    'tags' => ['Laravel 12','PHP', 'MySQL', 'Excel', 'Spatie', 'Telwind CSS','Chart.js'],
     'repo' => 'https://github.com/YOUR_USERNAME/inventory-system',
     'demo' => '#',
   ],
@@ -85,7 +127,7 @@ $projects = [
 $c = [
   'site'      => 'https://hasanshhade.com', // replace with the real address once published
   'brand'     => 'Hasan Shhade',
-  'form_mode' => 'mailto',                  // 'mailto' = opens the visitor's email app (works without a server); 'server' = contact.php (needs PHP hosting)
+  'form_mode' => 'mailto',                  // 'mailto' = opens the visitor's email app; 'server' = contact.php
   'name'      => ['en' => 'Hasan Shhade', 'ar' => 'حسن شحادي'],
   'role'      => ['en' => 'Backend & Full-Stack Web Developer', 'ar' => 'مطور واجهات خلفية ومواقع ويب متكاملة'],
   'email'     => 'hasnshhade11@gmail.com',
@@ -111,13 +153,13 @@ $c = [
     ['en' => 'RESTful APIs', 'ar' => 'RESTful APIs'],
     ['en' => 'Cybersecurity', 'ar' => 'الأمن السيبراني'],
   ],
-  'stats' => [ // [label, number, suffix]; the project count follows the list above automatically
+  'stats' => [
     [['en' => 'Completed Projects', 'ar' => 'مشاريع منجزة'], count($projects), ''],
     [['en' => 'Languages & Tools', 'ar' => 'لغة وأداة برمجية'], 16, '+'],
-    [['en' => 'Training Certificates', 'ar' => 'شهادات تدريبية'], 2, ''],
+    [['en' => 'Training Certificates', 'ar' => 'شهادات تدريبية'], 3, ''],
     [['en' => 'Years Building Web', 'ar' => 'سنوات من تطوير الويب'], 3, '+'],
   ],
-  'social' => [ // key: github | linkedin | telegram | youtube | whatsapp
+  'social' => [
     ['key' => 'github',   'label' => 'GitHub',   'url' => 'https://github.com/hasan-sh1'],
     ['key' => 'linkedin', 'label' => 'LinkedIn', 'url' => 'https://linkedin.com/in/YOUR_USERNAME'],
     ['key' => 'telegram', 'label' => 'Telegram', 'url' => 'https://t.me/U_Q_Y3'],
@@ -135,7 +177,7 @@ $c = [
      ['en' => 'Secure coding practices and analysis of HTTP/API traffic with Kali Linux, Burp Suite and Wireshark.', 'ar' => 'تطبيق معايير البرمجة الآمنة وفحص طلبات HTTP والـ API باستخدام Kali Linux وBurp Suite وWireshark.']],
   ],
   'skills' => [
-    [['en' => 'Backend & Web Development', 'ar' => 'تطوير الواجهات الخلفية والويب'], ['PHP', 'Laravel', 'RESTful APIs', 'JWT & OAuth', 'Spatie', 'React', 'Next.js', 'Bootstrap']],
+    [['en' => 'Backend & Web Development', 'ar' => 'تطوير الواجهات الخلفية والويب'], ['PHP', 'Laravel', 'RESTful APIs', 'JWT & OAuth', 'Spatie', 'React', 'Next.js', 'Bootstrap', 'Tailwind CSS']],
     [['en' => 'Programming Languages', 'ar' => 'لغات البرمجة'], ['PHP', 'JavaScript', 'Python', 'C#', 'Java', 'C++', 'HTML5', 'CSS3']],
     [['en' => 'Mobile & Desktop Development', 'ar' => 'تطوير تطبيقات الموبايل وسطح المكتب'], ['Flutter', '.NET', 'JavaFX']],
     [['en' => 'Databases & Servers', 'ar' => 'قواعد البيانات والسيرفرات'], ['MySQL', 'SQLite', 'SQL Server', 'Windows Server', 'Database Design', 'Deployment']],
@@ -148,6 +190,8 @@ $c = [
      ['en' => 'University of Aleppo. Currently in the 4th year.', 'ar' => 'جامعة حلب. طالب حالياً في السنة الرابعة.']],
     ['2022 – 2024', ['en' => 'Computer Technical Institute', 'ar' => 'المعهد التقاني للحاسوب'],
      ['en' => 'University of Aleppo. Graduated with a strong foundation in programming and computer accounting.', 'ar' => 'جامعة حلب. تخرّجت بأساس قوي في البرمجة والمحاسبة الحاسوبية.']],
+    ['2026', ['en' => 'Cyberior Training', 'ar' => 'تدريب منصة Cyberior'],
+     ['en' => 'Cybersecurity Training focusing on web and network security fundamentals.', 'ar' => 'تدريب متخصص في الأمن السيبراني وأساسيات أمن الويب والشبكات.']],
     ['2024 – 2025', ['en' => 'MAPS Organization Training', 'ar' => 'تدريب منظمة MAPS'],
      ['en' => 'Intensive hands-on Backend Development training specializing in Laravel.', 'ar' => 'تدريب عملي مكثف في تطوير الواجهات الخلفية باستخدام Laravel.']],
     ['2024', ['en' => '1000 Programmers Training', 'ar' => 'تدريب 1000 مبرمج'],
@@ -164,51 +208,51 @@ $c = [
      ['en' => 'Took part in building an integrated educational platform with interactive UIs, reports and certificates.', 'ar' => 'المشاركة في تطوير منصة إرادة كنظام تعليمي متكامل يشمل الواجهات التفاعلية والتقارير والشهادات.']],
   ],
   'ui' => [
-    'skip'      => ['en' => 'Skip to projects', 'ar' => 'تخطي إلى المشاريع'],
-    'n_about'   => ['en' => 'About', 'ar' => 'عني'],
-    'n_serv'    => ['en' => 'Services', 'ar' => 'خدماتي'],
-    'n_skills'  => ['en' => 'Skills', 'ar' => 'مهاراتي'],
-    'n_work'    => ['en' => 'Projects', 'ar' => 'أعمالي'],
-    'n_exp'     => ['en' => 'Journey', 'ar' => 'مسيرتي'],
-    'n_contact' => ['en' => 'Contact', 'ar' => 'تواصل معي'],
-    'gallery'   => ['en' => 'Gallery', 'ar' => 'المعرض'],
+    'skip'        => ['en' => 'Skip to projects', 'ar' => 'تخطي إلى المشاريع'],
+    'n_about'     => ['en' => 'About', 'ar' => 'عني'],
+    'n_serv'      => ['en' => 'Services', 'ar' => 'خدماتي'],
+    'n_skills'    => ['en' => 'Skills', 'ar' => 'مهاراتي'],
+    'n_work'      => ['en' => 'Projects', 'ar' => 'أعمالي'],
+    'n_exp'       => ['en' => 'Journey', 'ar' => 'مسيرتي'],
+    'n_contact'   => ['en' => 'Contact', 'ar' => 'تواصل معي'],
+    'gallery'     => ['en' => 'Gallery', 'ar' => 'المعرض'],
     'gallery_cta' => ['en' => 'Creative Gallery', 'ar' => 'معرضي الإبداعي'],
-    'lang_aria' => ['en' => 'Switch language to Arabic', 'ar' => 'التبديل إلى اللغة الإنجليزية'],
-    'avail'     => ['en' => 'Welcome to my professional portfolio', 'ar' => 'أهلاً بك في معرض أعمالي الاحترافي'],
-    'build'     => ['en' => 'I build', 'ar' => 'أبني'],
-    'view'      => ['en' => 'View Projects', 'ar' => 'استعراض أعمالي'],
-    'hire'      => ['en' => 'Let’s Work Together', 'ar' => 'لنعمل معاً'],
-    'cv'        => ['en' => 'Download CV', 'ar' => 'تحميل السيرة الذاتية'],
-    'h_about'   => ['en' => 'About Me', 'ar' => 'نبذة عني'],
-    'h_serv'    => ['en' => 'What I Do', 'ar' => 'الخدمات التي أقدمها'],
-    'h_skills'  => ['en' => 'Skills & Technologies', 'ar' => 'المهارات والتقنيات'],
-    'h_work'    => ['en' => 'Projects', 'ar' => 'المشاريع'],
-    'shot'      => ['en' => 'screenshot', 'ar' => 'لقطة شاشة'],
-    'repo'      => ['en' => 'Source Code', 'ar' => 'الكود المصدري'],
-    'demo'      => ['en' => 'Live Demo', 'ar' => 'معاينة حية'],
-    'soon'      => ['en' => 'Links coming soon', 'ar' => 'الروابط قريباً'],
-    'h_edu'     => ['en' => 'Education & Certificates', 'ar' => 'التعليم والشهادات'],
-    'h_exp'     => ['en' => 'My Journey', 'ar' => 'المسيرة والخبرات'],
-    'h_contact' => ['en' => 'Get in Touch', 'ar' => 'تواصل معي'],
-    'm_email'   => ['en' => 'Email', 'ar' => 'البريد الإلكتروني'],
-    'm_wa'      => ['en' => 'WhatsApp', 'ar' => 'واتساب'],
-    'm_wa_cta'  => ['en' => 'Chat with me', 'ar' => 'راسلني مباشرة'],
-    'm_tg'      => ['en' => 'Telegram', 'ar' => 'تيليغرام'],
-    'copy'      => ['en' => 'Copy', 'ar' => 'نسخ'],
-    'copied'    => ['en' => 'Copied', 'ar' => 'تم النسخ'],
-    'copy_aria' => ['en' => 'Copy email address', 'ar' => 'نسخ عنوان البريد'],
-    'l_name'    => ['en' => 'Your Name', 'ar' => 'الاسم الكامل'],
-    'l_email'   => ['en' => 'Email Address', 'ar' => 'البريد الإلكتروني'],
-    'l_msg'     => ['en' => 'Message', 'ar' => 'رسالتك'],
-    'send'      => ['en' => 'Send Message', 'ar' => 'إرسال الرسالة'],
-    'hint'      => ['en' => 'This opens your email app with the message ready to send.', 'ar' => 'سيفتح تطبيق البريد لديك والرسالة جاهزة للإرسال.'],
-    'opening'   => ['en' => 'Opening your email app...', 'ar' => 'جارٍ فتح تطبيق البريد...'],
-    'subject'   => ['en' => 'Portfolio message from', 'ar' => 'رسالة من الموقع من'],
-    'sending'   => ['en' => 'Sending...', 'ar' => 'جاري الإرسال...'],
-    'fill'      => ['en' => 'Please fill in all fields correctly.', 'ar' => 'يرجى تعبئة جميع الحقول بشكل صحيح.'],
-    'net'       => ['en' => 'Network error. Please try again.', 'ar' => 'حدث خطأ في الاتصال، يرجى المحاولة مجدداً.'],
-    'rights'    => ['en' => 'All rights reserved.', 'ar' => 'جميع الحقوق محفوظة.'],
-    'to_top'    => ['en' => 'Back to top', 'ar' => 'العودة للأعلى'],
+    'lang_aria'   => ['en' => 'Switch language to Arabic', 'ar' => 'التبديل إلى اللغة الإنجليزية'],
+    'avail'       => ['en' => 'Welcome to my professional portfolio', 'ar' => 'أهلاً بك في معرض أعمالي الاحترافي'],
+    'build'       => ['en' => 'I build', 'ar' => 'أبني'],
+    'view'        => ['en' => 'View Projects', 'ar' => 'استعراض أعمالي'],
+    'hire'        => ['en' => 'Let’s Work Together', 'ar' => 'لنعمل معاً'],
+    'cv'          => ['en' => 'Download CV', 'ar' => 'تحميل السيرة الذاتية'],
+    'h_about'     => ['en' => 'About Me', 'ar' => 'نبذة عني'],
+    'h_serv'      => ['en' => 'What I Do', 'ar' => 'الخدمات التي أقدمها'],
+    'h_skills'    => ['en' => 'Skills & Technologies', 'ar' => 'المهارات والتقنيات'],
+    'h_work'      => ['en' => 'Projects', 'ar' => 'المشاريع'],
+    'shot'        => ['en' => 'screenshot', 'ar' => 'لقطة شاشة'],
+    'repo'        => ['en' => 'Source Code', 'ar' => 'الكود المصدري'],
+    'demo'        => ['en' => 'Live Demo', 'ar' => 'معاينة حية'],
+    'soon'        => ['en' => 'Links coming soon', 'ar' => 'الروابط قريباً'],
+    'h_edu'       => ['en' => 'Education & Certificates', 'ar' => 'التعليم والشهادات'],
+    'h_exp'       => ['en' => 'My Journey', 'ar' => 'المسيرة والخبرات'],
+    'h_contact'   => ['en' => 'Get in Touch', 'ar' => 'تواصل معي'],
+    'm_email'     => ['en' => 'Email', 'ar' => 'البريد الإلكتروني'],
+    'm_wa'        => ['en' => 'WhatsApp', 'ar' => 'واتساب'],
+    'm_wa_cta'    => ['en' => 'Chat with me', 'ar' => 'راسلني مباشرة'],
+    'm_tg'        => ['en' => 'Telegram', 'ar' => 'تيليغرام'],
+    'copy'        => ['en' => 'Copy', 'ar' => 'نسخ'],
+    'copied'      => ['en' => 'Copied', 'ar' => 'تم النسخ'],
+    'copy_aria'   => ['en' => 'Copy email address', 'ar' => 'نسخ عنوان البريد'],
+    'l_name'      => ['en' => 'Your Name', 'ar' => 'الاسم الكامل'],
+    'l_email'     => ['en' => 'Email Address', 'ar' => 'البريد الإلكتروني'],
+    'l_msg'       => ['en' => 'Message', 'ar' => 'رسالتك'],
+    'send'        => ['en' => 'Send Message', 'ar' => 'إرسال الرسالة'],
+    'hint'        => ['en' => 'This opens your email app with the message ready to send.', 'ar' => 'سيفتح تطبيق البريد لديك والرسالة جاهزة للإرسال.'],
+    'opening'     => ['en' => 'Opening your email app...', 'ar' => 'جارٍ فتح تطبيق البريد...'],
+    'subject'     => ['en' => 'Portfolio message from', 'ar' => 'رسالة من الموقع من'],
+    'sending'     => ['en' => 'Sending...', 'ar' => 'جاري الإرسال...'],
+    'fill'        => ['en' => 'Please fill in all fields correctly.', 'ar' => 'يرجى تعبئة جميع الحقول بشكل صحيح.'],
+    'net'         => ['en' => 'Network error. Please try again.', 'ar' => 'حدث خطأ في الاتصال، يرجى المحاولة مجدداً.'],
+    'rights'      => ['en' => 'All rights reserved.', 'ar' => 'جميع الحقوق محفوظة.'],
+    'to_top'      => ['en' => 'Back to top', 'ar' => 'العودة للأعلى'],
   ],
 ];
 
@@ -229,7 +273,6 @@ $_SESSION['csrf'] = $_SESSION['csrf'] ?? bin2hex(random_bytes(16));
 function e($s): string { return htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8'); }
 function t($v): string { global $L; return is_array($v) ? (string)($v[$L] ?? $v['en'] ?? '') : (string)$v; }
 function x($v): string { return e(t($v)); }
-// A link is shown only when it is a real URL (not '#', empty or a YOUR_USERNAME placeholder)
 function real($u): bool { return is_string($u) && $u !== '' && $u !== '#' && stripos($u, 'YOUR_USERNAME') === false; }
 
 function social_icon(string $k): string
@@ -258,12 +301,32 @@ function social_links(array $social): string
 
 $u = $c['ui'];
 $has = fn(string $f): bool => is_file(__DIR__ . '/' . $f);
+
+// Resolves project image from 'img' key first, then falls back to slug.(png|jpg|jpeg|webp)
+$projectImg = function (array $p) use ($has): ?string {
+  $img = ltrim((string)($p['img'] ?? ''), '/');
+  if ($img !== '') {
+    $path = str_contains($img, '/') ? $img : 'assets/img/' . $img;
+    if ($has($path)) return $path;
+  }
+  $slug = (string)($p['slug'] ?? '');
+  if ($slug !== '') {
+    foreach (['png', 'jpg', 'jpeg', 'webp'] as $ext) {
+      $path = 'assets/img/' . $slug . '.' . $ext;
+      if ($has($path)) return $path;
+    }
+  }
+  return null;
+};
+
 $name = t($c['name']);
 $social = array_values(array_filter($c['social'], fn($s) => real($s['url'] ?? '')));
 $byKey = [];
 foreach ($social as $s) $byKey[strtolower($s['key'])] = $s['url'];
 $photo = null;
-foreach (['me.jpg', 'me.jpeg', 'me.webp', 'me.png'] as $f) { if ($has('assets/img/' . $f)) { $photo = 'assets/img/' . $f; break; } }
+foreach (['me.jpg', 'me.jpeg', 'me.webp', 'me.png'] as $f) {
+  if ($has('assets/img/' . $f)) { $photo = 'assets/img/' . $f; break; }
+}
 $mailto = ($c['form_mode'] ?? 'mailto') !== 'server';
 $ld = [
   '@context' => 'https://schema.org', '@type' => 'Person', 'name' => $name, 'jobTitle' => t($c['role']), 'url' => $c['site'],
@@ -292,17 +355,20 @@ $fav = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Sora:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css?v=<?= @filemtime(__DIR__ . '/assets/style.css') ?: 1 ?>">
   <style>
-/* Loaded after style.css: overrides + new components. Safe to keep next to your existing CSS. */
+/* Loaded after style.css: overrides + new components */
 
 /* WhatsApp icon: brand green */
 .soc.s-whatsapp .ic,.soc.s-whatsApp .ic,.ic-whatsapp,.ic-whatsApp{color:#25D366!important;fill:#25D366!important}
 .soc.s-whatsapp:hover,.soc.s-whatsApp:hover{border-color:#25D366!important;background:rgba(37,211,102,.12)!important;box-shadow:0 0 22px rgba(37,211,102,.35)!important}
 
-/* Smaller, calmer project cards */
+/* Smaller, calmer project cards + automatic image dimming */
 .cards{grid-template-columns:repeat(auto-fill,minmax(290px,1fr))!important;gap:20px!important}
 .cards .card{padding:16px!important;gap:10px!important;border-radius:20px!important}
-.cards .pv{height:128px!important;border-radius:14px!important;transform:none!important}
-.cards .pv img{width:100%;height:100%;object-fit:cover}
+.cards .pv{position:relative;height:128px!important;border-radius:14px!important;transform:none!important}
+.cards .pv img{width:100%;height:100%;object-fit:cover;filter:brightness(.76) saturate(.95);transition:transform .45s cubic-bezier(.2,.8,.2,1),filter .35s ease}
+.cards .pv:has(img)::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,8,36,.22) 0%,rgba(5,5,12,.58) 100%);pointer-events:none;transition:opacity .35s ease}
+.cards .card:hover .pv img,.cards .card:active .pv img{filter:brightness(1) saturate(1.06);transform:scale(1.05)}
+.cards .card:hover .pv:has(img)::after,.cards .card:active .pv:has(img)::after{opacity:.18}
 .cards .pn{display:flex;flex-direction:column;align-items:center;gap:2px}
 .cards .pn b{font-size:48px;font-weight:800;line-height:1}
 .cards .pn small{font:400 12px 'JetBrains Mono',monospace;color:#8F7DB0}
@@ -369,7 +435,6 @@ html[lang=ar] .soon,html[lang=ar] .cards .pn small{font-family:'Cairo',sans-seri
         <div class="cta">
           <a class="btn" href="#work"><?= x($u['view']) ?></a>
           <a class="btn ghost" href="#contact"><?= x($u['hire']) ?></a>
-          <!-- ضع ملفك باسم assets/Hasan_Shhade_CV.pdf ليعمل زر تحميل السيرة الذاتية -->
           <a class="btn ghost" href="assets/Hasan_Shhade_CV.pdf" download><?= x($u['cv']) ?></a>
           <a class="btn ghost gallery-shortcut" href="gallery.php"><span data-l="ar">معرضي الإبداعي</span><span data-l="en">Creative Gallery</span></a>
         </div>
@@ -438,11 +503,15 @@ html[lang=ar] .soon,html[lang=ar] .cards .pn small{font-family:'Cairo',sans-seri
     <section id="work" class="wrap sec">
       <h2><?= x($u['h_work']) ?></h2>
       <div class="cards">
-        <?php foreach ($c['projects'] as $idx => $p): $repo = real($p['repo'] ?? ''); $demo = real($p['demo'] ?? ''); ?>
+        <?php foreach ($c['projects'] as $idx => $p):
+          $repo = real($p['repo'] ?? '');
+          $demo = real($p['demo'] ?? '');
+          $pImg = $projectImg($p);
+        ?>
           <article class="card">
             <div class="pv">
-              <?php if ($has('assets/img/' . $p['slug'] . '.jpg')): ?>
-                <img src="assets/img/<?= e($p['slug']) ?>.jpg" alt="<?= x($p['title']) ?> <?= x($u['shot']) ?>" loading="lazy" width="640" height="400">
+              <?php if ($pImg !== null): ?>
+                <img src="<?= e($pImg) ?>" alt="<?= x($p['title']) ?> <?= x($u['shot']) ?>" loading="lazy" width="640" height="400">
               <?php else: ?>
                 <div class="pn"><b class="gt"><?= str_pad((string)($idx + 1), 2, '0', STR_PAD_LEFT) ?></b><small><?= e($p['tags'][0] ?? '') ?></small></div>
               <?php endif; ?>
@@ -538,7 +607,7 @@ html[lang=ar] .soon,html[lang=ar] .cards .pn small{font-family:'Cairo',sans-seri
       await navigator.clipboard.writeText(b.dataset.copy);
       b.textContent = b.dataset.done; b.classList.add('ok');
       setTimeout(() => { b.textContent = old; b.classList.remove('ok'); }, 1800);
-    } catch { /* clipboard blocked: the address is still visible and clickable */ }
+    } catch { /* clipboard blocked */ }
   });
 
   const f = $('#mf');
